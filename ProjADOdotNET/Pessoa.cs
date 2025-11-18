@@ -16,6 +16,7 @@ namespace ProjADOdotNET
         public DateOnly DataNascimento { get; private set; }
 
         public List<Telefone> Telefones { get; private set; } = new List<Telefone>();
+        public  List<Endereco> Enderecos { get; private set; } = new List<Endereco>();
 
         public Pessoa(string nome, string cpf, DateOnly dataNascimento)
         {

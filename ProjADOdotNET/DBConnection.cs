@@ -11,7 +11,7 @@ namespace ProjADOdotNET
         public string ConnectionString { get; private set; } = string.Empty;
         public static string GetConnectionString()
         {
-            return "INSIRA SUA CONEXÃO AQUI";
+            return "Data Source=localhost;Initial Catalog=AulaADO;User Id = sa;Password = SqlServer@1996; Connect Timeout=30;Encrypt=False;TrustServerCertificate=False;";
         }
 
 
